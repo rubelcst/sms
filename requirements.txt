@@ -3,3 +3,4 @@ pydantic
 uvicorn
 pymysql
 sqlalchemy
+psycopg2-binary
